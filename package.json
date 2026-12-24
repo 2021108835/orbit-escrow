@@ -1,0 +1,1 @@
+{"name":"orbit-escrow","version":"0.1.0","type":"module","description":"Verifiable bounty escrow for AI agents on Stellar testnet","scripts":{"test":"node --test","demo":"node scripts/demo.mjs","start":"node src/server.mjs"},"dependencies":{"@stellar/stellar-sdk":"^13.0.0"},"license":"MIT"}
